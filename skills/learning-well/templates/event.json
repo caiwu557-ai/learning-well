@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "event_id": null,
+  "course_id": null,
+  "item_id": null,
+  "objective_id": null,
+  "fact_version": null,
+  "timestamp": null,
+  "kind": null,
+  "source_ref": null,
+  "prompt": null,
+  "learner_response": null,
+  "accuracy": "ungraded",
+  "hint_level": null,
+  "error_tags": [],
+  "confidence": null,
+  "seconds_since_answer_exposure": null,
+  "supersedes_event_id": null
+}

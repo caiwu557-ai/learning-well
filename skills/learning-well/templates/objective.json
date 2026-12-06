@@ -1,0 +1,15 @@
+{
+  "item_id": null,
+  "objective_id": null,
+  "target_behavior": null,
+  "fact_version": null,
+  "evidence_state": "unknown",
+  "status": "unassessed",
+  "last_event_id": null,
+  "last_observed_at": null,
+  "next_review_at": null,
+  "accuracy": "ungraded",
+  "hint_level": null,
+  "error_tags": [],
+  "history_event_ids": []
+}
